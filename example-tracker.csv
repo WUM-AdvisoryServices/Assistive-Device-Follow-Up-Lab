@@ -1,0 +1,2 @@
+case_id,school_code,checkpoint_day,contact_status,use_status,barrier_code,referral_status,next_action_date,resolution_status
+AD-001,S1,30,complete,some_settings,comfort,sent,2027-04-01,open
